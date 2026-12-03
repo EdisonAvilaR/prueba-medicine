@@ -21,6 +21,10 @@ Servicio backend desarrollado con **Spring Boot** y **Java** para autenticación
 | `POST` | /auth/login | Inicia sesión y autentica al usuario
 | `POST` | /auth/register | Registra un nuevo usuario
 
+## Esquema BD
+
+![Esquema de base de datos](https://github.com/user-attachments/assets/1bc41642-bb16-4b78-b47e-2d42ac42cb55)
+
 ## Ejecución
 
 ```bash
